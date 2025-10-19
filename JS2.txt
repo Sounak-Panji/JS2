@@ -1,0 +1,162 @@
+1. Create an object named student with the following properties:
+    ● name: "Rahul"
+    ● age: 21
+    ● courses: an array containing "Math", "Physics", and "Chemistry"
+    Then, perform the following operations:
+    1. Add a new property grade with the value "A".
+    2. Update the age to 22.
+    3. Delete the courses property.
+
+-> let course = ["Math", "Physics", "Chemistry"]; 
+    let obj = {
+        name: "Rahul",
+        age: 21,
+        courses: course,
+    };
+    obj.grade = "A"; // Adding a new property grade with the value "A"
+    obj.age = 22; // Updating  the age to 22
+    delete obj.courses; // Deleting the courses property
+
+2. Write a function checkEligibility that takes an age as a parameter
+    and returns:
+    ● "Eligible" if age is 18 or above
+    ● "Not Eligible" if age is below 18
+    Use an if-else statement.
+
+->  function checkEligibility(age){
+        if(age>=18){
+            return "Eligible";
+        }
+        else{
+            return "Not Eligible";
+        }
+    }
+
+3. Write a function getDayName that takes a number (1-7) and returns the
+corresponding day of the week. Use a switch statement.
+
+-> function getDayName(num){
+    switch(num){
+        case 1:
+            return("Sunday");
+        case 2:
+            return("Monday");
+        case 3:
+            return("Tuesday");
+        case 4:
+            return("Wednesday");
+        case 5:
+            return("Thursday");
+        case 6:
+            return("Friday");
+        case 7:
+            return("Saturday");
+        default:
+            return("Invalid Number");
+    }
+};
+
+4. Rewrite the checkEligibility function from Question 2 using the
+ternary operator.
+
+->  function checkEligibility(age){
+        return(age>=18?"Eligible":"Not Eligible");
+    };
+
+5. Given an array numbers = [1, 2, 3, 4, 5], perform the following:
+    1. Use a for loop to print each number.
+    2. Use a while loop to print each number.
+    3. Use a for-in loop to print each index.
+    4. Use a for-of loop to print each number.
+
+->  let numbers = [1, 2, 3, 4, 5];
+
+    for(let i=0;i<numbers.length;i++){  // Using for loop
+        console.log(numbers[i]);
+    }
+
+    let i = 0;    // Using while loop
+    while(i<numbers.length){
+        console.log(numbers[i]);
+        i++;
+    }
+
+    for(const desc of numbers){  // Printing the values (Using for-of loop)
+        console.log(desc);
+    }
+
+    for(const desc in numbers){  // Printing the indexes (Using for-in loop)
+        console.log(desc);
+    }
+
+6. Explain what functions are in JavaScript and provide an example of a
+function that adds two numbers.
+
+-> In JavaScript, functions are the block of organised and reusable code to perform a specific task.They can be stored in variables, returned from other functions and passed as arguments. Some function expresions in JS are Named function, Arrow function, Anonymous function, IIFE.
+
+# function add(a,b){
+    return a+b;
+};
+console.log(add(5,3));
+
+7. Convert the add function from Question 6 into an arrow function.
+
+-> let add = (a,b)=>{
+    return a+b;
+};
+console.log(add(5,3));
+
+8. Write a function greet that takes a name and a callback function. The
+greet function should call the callback with the name.
+
+->  function greet(name,callback){
+        console.log(callback()+name);   
+    }
+    function hello(){
+        return "Hello! ";
+    }
+    greet('Sounak',hello);
+
+9. Given the array:
+    const fruits = ["apple", "banana", "cherry"];
+    1. What is the length of the array?
+    2. Add "date" to the end of the array using the length property.
+
+-> 1.Length of the array is 3.
+   2.const fruits = ["apple", "banana", "cherry"];
+    fruits[fruits.length] = "date";
+    // console.log(fruits);
+
+10. Given the string text = " Hello World! ", perform the following:
+    1. Trim the whitespace.
+    2. Convert to uppercase.
+    3. Check if it includes "World".
+
+->  let text = " Hello World! ";
+    console.log(text.trim());
+    console.log(text.toUpperCase());
+    if(text.indexOf("World")){
+        console.log("It includes World");
+    }
+    else{
+        console.log("It does not include World");
+    }
+
+11. Given the array numbers = [1, 2, 3, 4, 5], perform the following:
+    1. Add 6 to the end.
+    2. Remove the first element.
+    3. Find the index of 4.
+    4. Check if all numbers are greater than 0.
+
+->  const numbers = [1, 2, 3, 4, 5];
+    numbers[numbers.length] = 6;
+    numbers.shift();
+    console.log(numbers[4]);
+    let lessThanZero = numbers.some((num)=>num<0);
+    if(!lessThanZero){
+        console.log("all numbers are greater than 0");
+    }
+    else{
+        console.log("all numbers are NOT greater than 0");
+    }
+
